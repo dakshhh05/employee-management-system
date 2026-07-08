@@ -1,0 +1,312 @@
+{
+  "admin": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "password123"
+    }
+  ],
+  "employees": [
+    {
+      "id": 101,
+      "name": "John",
+      "email": "john@example.com",
+      "password": "password123",
+      "activeTasks": 2,
+      "newTasks": 1,
+      "completedTasks": 2,
+      "failedTasks": 0,
+      "tasks": [
+        {
+          "taskTitle": "Design Landing Page",
+          "taskDescription": "Create a responsive landing page.",
+          "taskDate": "2026-08-10",
+          "category": "Design",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Fix Navbar",
+          "taskDescription": "Resolve navbar responsiveness.",
+          "taskDate": "2026-08-12",
+          "category": "Development",
+          "active": true,
+          "newTask": false,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Update Footer",
+          "taskDescription": "Add social media links.",
+          "taskDate": "2026-08-05",
+          "category": "UI",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Logo Design",
+          "taskDescription": "Create new company logo.",
+          "taskDate": "2026-08-01",
+          "category": "Design",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Bug Testing",
+          "taskDescription": "Test dashboard bugs.",
+          "taskDate": "2026-08-14",
+          "category": "Testing",
+          "active": false,
+          "newTask": false,
+          "completed": false,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Emma",
+      "email": "emma@example.com",
+      "password": "password123",
+      "activeTasks": 1,
+      "newTasks": 2,
+      "completedTasks": 3,
+      "failedTasks": 1,
+      "tasks": [
+        {
+          "taskTitle": "API Integration",
+          "taskDescription": "Connect frontend with backend.",
+          "taskDate": "2026-08-11",
+          "category": "Development",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Database Backup",
+          "taskDescription": "Backup production database.",
+          "taskDate": "2026-08-13",
+          "category": "Database",
+          "active": false,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Dashboard Testing",
+          "taskDescription": "Perform UI testing.",
+          "taskDate": "2026-08-02",
+          "category": "Testing",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Authentication",
+          "taskDescription": "Implement JWT login.",
+          "taskDate": "2026-08-04",
+          "category": "Backend",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Email Service",
+          "taskDescription": "Configure email notifications.",
+          "taskDate": "2026-08-06",
+          "category": "Backend",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Deploy Server",
+          "taskDescription": "Deploy staging server.",
+          "taskDate": "2026-08-07",
+          "category": "DevOps",
+          "active": false,
+          "newTask": false,
+          "completed": false,
+          "failed": true
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Michael",
+      "email": "michael@example.com",
+      "password": "password123",
+      "activeTasks": 2,
+      "newTasks": 1,
+      "completedTasks": 1,
+      "failedTasks": 1,
+      "tasks": [
+        {
+          "taskTitle": "Create Login UI",
+          "taskDescription": "Build login page.",
+          "taskDate": "2026-08-10",
+          "category": "Frontend",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Redux Setup",
+          "taskDescription": "Configure Redux Toolkit.",
+          "taskDate": "2026-08-12",
+          "category": "Frontend",
+          "active": true,
+          "newTask": false,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Fix Sidebar",
+          "taskDescription": "Correct sidebar layout.",
+          "taskDate": "2026-08-05",
+          "category": "UI",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Payment Gateway",
+          "taskDescription": "Integrate payment API.",
+          "taskDate": "2026-08-08",
+          "category": "Backend",
+          "active": false,
+          "newTask": false,
+          "completed": false,
+          "failed": true
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Sophia",
+      "email": "sophia@example.com",
+      "password": "password123",
+      "activeTasks": 1,
+      "newTasks": 1,
+      "completedTasks": 2,
+      "failedTasks": 0,
+      "tasks": [
+        {
+          "taskTitle": "Write Documentation",
+          "taskDescription": "Prepare project documentation.",
+          "taskDate": "2026-08-09",
+          "category": "Documentation",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Code Review",
+          "taskDescription": "Review frontend PRs.",
+          "taskDate": "2026-08-04",
+          "category": "Review",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Bug Report",
+          "taskDescription": "Prepare bug report.",
+          "taskDate": "2026-08-03",
+          "category": "Testing",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "name": "David",
+      "email": "david@example.com",
+      "password": "password123",
+      "activeTasks": 3,
+      "newTasks": 2,
+      "completedTasks": 2,
+      "failedTasks": 1,
+      "tasks": [
+        {
+          "taskTitle": "Optimize Images",
+          "taskDescription": "Compress website images.",
+          "taskDate": "2026-08-09",
+          "category": "Performance",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "SEO Audit",
+          "taskDescription": "Improve SEO score.",
+          "taskDate": "2026-08-11",
+          "category": "Marketing",
+          "active": true,
+          "newTask": true,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Dark Mode",
+          "taskDescription": "Implement dark mode.",
+          "taskDate": "2026-08-12",
+          "category": "Frontend",
+          "active": true,
+          "newTask": false,
+          "completed": false,
+          "failed": false
+        },
+        {
+          "taskTitle": "Analytics Setup",
+          "taskDescription": "Configure analytics.",
+          "taskDate": "2026-08-02",
+          "category": "Analytics",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Accessibility Fixes",
+          "taskDescription": "Improve accessibility.",
+          "taskDate": "2026-08-01",
+          "category": "UI",
+          "active": false,
+          "newTask": false,
+          "completed": true,
+          "failed": false
+        },
+        {
+          "taskTitle": "Server Migration",
+          "taskDescription": "Migrate to new server.",
+          "taskDate": "2026-08-06",
+          "category": "DevOps",
+          "active": false,
+          "newTask": false,
+          "completed": false,
+          "failed": true
+        }
+      ]
+    }
+  ]
+}
